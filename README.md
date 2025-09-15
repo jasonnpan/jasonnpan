@@ -15,5 +15,5 @@
   - **Frameworks:** React/React Native, Node.js, Express.js, Next.js
   - **Technologies:** HTML/CSS, Firebase, Tailwind, MongoDB, Supabase, NoSQL, PostgreSQL, Redux
 - 🌱 When I'm not coding, I enjoy playing volleyball, gaming, and cooking!
-- 🚀 Let's Connect! ~ <j7pan@uwaterloo.ca> ~ [/in/jasonpann/](https://www.linkedin.com/in/jasonpann)
+- 🚀 Let's Connect! ~ [/in/jasonpann/](https://www.linkedin.com/in/jasonpann)
   
