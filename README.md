@@ -2,7 +2,7 @@ i love learning new things :)
 
 * incoming swe @ [whatnot](https://www.whatnot.com)
 * prev interned @ [whatnot](https://www.whatnot.com) (2x) + [faire](https://www.faire.com/) <br>
-* studying cs @ [university of waterloo](https://uwaterloo.ca/) <br>
+* studying cs @ [the university of waterloo](https://uwaterloo.ca/) <br>
 
 interested in all things e-commerce, infra, and design!
 
